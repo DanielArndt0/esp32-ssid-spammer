@@ -32,45 +32,6 @@ The codebase was reorganized into a small library-oriented structure to make the
 - automatic channel hopping for broader visibility
 - modular source organization with separate application logic and execution file
 
-## Project Structure
-
-```bash
-├── examples/
-│   └── usage.ino
-├── include/
-│   └── spammer.hpp
-├── src/
-│   └──spammer.cpp
-└── README.md
-```
-
-## Modules
-
-### [spammer.hpp](include/spammer.hpp)
-
-Centralizes the library definitions and interface:
-
-- class and attribute declarations
-- parameter documentation
-- encapsulation of internal variables
-
-### [spammer.cpp](src/spammer.cpp)
-
-Handles the application and `Wi-Fi` logic:
-
-- hardware radio initialization
-- `802.11` beacon frame construction and `MAC` address generation
-- channel switching and timing control
-- raw packet injection into the network
-
-### [usage.ino](examples/usage.ino)
-
-Handles the primary entry point:
-
-- serial communication setup
-- spammer object instantiation
-- cyclic execution via the main loop
-
 ## Current Behavior
 
 - the system chooses a random starting `Wi-Fi` channel
@@ -83,7 +44,3 @@ Handles the primary entry point:
 This tool is intended strictly for educational and testing purposes. Utilizing this code to disrupt public networks or interfere with wireless communications without explicit authorization is illegal and unethical.
 
 The default `SSID` list can be expanded or modified directly within the implementation file, provided each network name remains under the **32-character limit** and ends with a newline character.
-
-## Author
-
-[Daniel Arndt](https://github.com/DanielArndt0)
