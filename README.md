@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/esp32-beacon](https://github.com/mcc-embedded/esp32-beacon). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # SSID Spammer for ESP32
 
 A beacon frame generator firmware example for the `ESP32` using the `Arduino` framework and an object-oriented interface.
